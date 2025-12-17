@@ -1,0 +1,179 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden; /* prevent horizontal scrolling */
+}
+
+.main-header{
+    width: 100%;
+    height: auto;
+    background-image: url("../assets/img/background chess.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 0px;
+    min-height: 80vh;
+}
+
+.main-header h1{
+    text-align: center;
+    font-size: 150px;
+    margin: -20px;
+    font-family: Georgia, serif;
+    text-decoration-color: white;
+}
+
+.main-header h2{
+    text-align: center;
+    font-size: 40px;
+    padding-bottom: 50px !important;
+    margin: -5px;
+}
+
+.main-header p{
+    text-align: center;
+    font-family: Helvetica, sans-serif
+    font-size: 19px;
+    margin-top: 450px;
+    margin-left: 290px;
+    margin-right: 290px;
+    margin-bottom: -70px;
+    font: bolder;
+    font-family: Georgia, serif;
+    display: block;
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+}
+
+/* NAV BAR */
+.nav-bar2 {
+    width: 100%;
+    background: linear-gradient(135deg, #2c3e50, #1a252f);
+    padding: 15px 0px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    background-size: cover;
+}
+
+/* NAV LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+/* LINKS */
+.nav-links li a {
+    color: #f5f5f5;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: all 0.25s ease;
+}
+
+/* HOVER EFFECT */
+.nav-links li a:hover {
+    background-color: #f0d9b5;
+    color: #2c3e50;
+    transform: translateY(-2px);
+}
+
+.link-chess {
+    margin: 0;
+    padding: 0;
+    background-color: lightgray;
+    margin: 0;
+    padding: 20px 0;
+}
+
+.link-chess-content {
+    display: flex;
+    justify-content: center; 
+    gap: 50px;
+    align-items: flex-start;
+}
+
+/* LEFT column (videos) */
+.chess-videos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* RIGHT column (list) */
+.link-chess-list {
+    max-width: 600px;
+}
+
+/* Optional cleanup for headings */
+.link-chess h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.link-chess-list h1 {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+/* Lists */
+.link-chess-list ol {
+    padding-left: 20px;
+}
+
+.link-chess-list ul {
+    padding-left: 20px;
+}
+
+/* Mobile stacking */
+@media (max-width: 900px) {
+    .link-chess-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+.tableau {
+    background-color: lightgray; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+/* Center the heading */
+.tableau h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Center the Tableau embed */
+.tableauPlaceholder {
+    display: flex;
+    justify-content: center;
+}
+
+.back-to-top {
+    display: block;
+    margin: 40px auto; 
+    padding: 12px 20px;
+    width: fit-content;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #2c3e50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* Hover effect */
+.back-to-top:hover {
+    background-color: #1a252f;
+}
